@@ -1,0 +1,37 @@
+
+--- IN-DEPTH WEATHER INTELLIGENCE REPORT ---
+1. Hottest City: Pune at 36.19C
+2. Coldest City: Toronto at 2.18C
+3. Global Average Temperature: 23.07C
+4. Maximum Humidity: Kolkata (100%)
+5. Minimum Humidity: Pune (22%)
+6. Highest Wind Speed: New York (10.8 m/s)
+7. Cities with Humidity > 80%: 48
+8. Cities with Pleasant Weather (20C-30C): 74
+
+9. Top 3 Hottest Cities Ranking:
+   1. Pune: 36.19C
+   2. Surat: 35.99C
+   3. Surat: 35.99C
+
+10. Weather Condition Summary:
+   - Broken clouds: 50 cities
+   - Clear sky: 33 cities
+   - Dust: 5 cities
+   - Few clouds: 16 cities
+   - Haze: 39 cities
+   - Heavy intensity rain: 1 cities
+   - Light intensity drizzle rain: 2 cities
+   - Light intensity shower rain: 3 cities
+   - Light rain: 6 cities
+   - Mist: 4 cities
+   - Moderate rain: 4 cities
+   - Overcast clouds: 41 cities
+   - Scattered clouds: 46 cities
+   - Shower rain: 1 cities
+   - Smoke: 4 cities
+   - Thunderstorm: 1 cities
+   - Thunderstorm with light rain: 4 cities
+
+11. Total records in database: 260
+12. Last Database Sync: 2026-03-31 12:54:55.513580
