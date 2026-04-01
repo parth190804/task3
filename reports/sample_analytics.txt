@@ -1,37 +1,116 @@
+[1] TOTAL DATA SAMPLES COLLECTED:
+   total_records
+0             44
 
---- IN-DEPTH WEATHER INTELLIGENCE REPORT ---
-1. Hottest City: Pune at 36.19C
-2. Coldest City: Toronto at 2.18C
-3. Global Average Temperature: 23.07C
-4. Maximum Humidity: Kolkata (100%)
-5. Minimum Humidity: Pune (22%)
-6. Highest Wind Speed: New York (10.8 m/s)
-7. Cities with Humidity > 80%: 48
-8. Cities with Pleasant Weather (20C-30C): 74
+[2] AVG TEMP BY LOCATION (JOIN cities + logs):
+    city_name  avg_temp
+0   Ahmedabad    30.020
+1   Bengaluru    30.910
+2      Berlin     1.185
+3     Chennai    32.050
+4       Delhi    30.050
+5       Dubai    23.695
+6   Hong Kong    25.935
+7   Hyderabad    31.230
+8      Jaipur    28.620
+9     Kolkata    32.470
+10     London     8.785
+11     Moscow    11.740
+12     Mumbai    29.990
+13   New York    20.415
+14      Paris     9.610
+15       Pune    31.570
+16  Singapore    30.850
+17      Surat    30.990
+18     Sydney    25.180
+19      Tokyo    13.190
+20    Toronto     5.685
+21     Valsād    31.030
 
-9. Top 3 Hottest Cities Ranking:
-   1. Pune: 36.19C
-   2. Surat: 35.99C
-   3. Surat: 35.99C
+[3] MAXIMUM HUMIDITY IDENTIFIED:
+   max_humidity
+0            97
 
-10. Weather Condition Summary:
-   - Broken clouds: 50 cities
-   - Clear sky: 33 cities
-   - Dust: 5 cities
-   - Few clouds: 16 cities
-   - Haze: 39 cities
-   - Heavy intensity rain: 1 cities
-   - Light intensity drizzle rain: 2 cities
-   - Light intensity shower rain: 3 cities
-   - Light rain: 6 cities
-   - Mist: 4 cities
-   - Moderate rain: 4 cities
-   - Overcast clouds: 41 cities
-   - Scattered clouds: 46 cities
-   - Shower rain: 1 cities
-   - Smoke: 4 cities
-   - Thunderstorm: 1 cities
-   - Thunderstorm with light rain: 4 cities
+[4] CITIES EXPERIENCING EXTREME HEAT (>30°C):
+    city_name  temperature
+0      Valsād        31.03
+1       Delhi        30.05
+2   Bengaluru        30.86
+3     Chennai        32.11
+4     Kolkata        31.97
+5   Hyderabad        31.23
+6        Pune        31.57
+7   Singapore        31.29
+8       Surat        31.99
+9   Bengaluru        30.96
+10    Chennai        31.99
+11    Kolkata        32.97
+12  Ahmedabad        31.02
+13  Singapore        30.41
 
-11. Total records in database: 260
-12. Last Database Sync: 2026-03-31 12:54:55.513580
+[5] SYSTEM ALERT SUMMARY (Table 3):
+  alert_type  count
+0   ADVISORY     13
+1     NOTICE      2
+
+[6] PRECIPITATION WATCH (Rain/Drizzle/Storm):
+  city_name                  description
+0     Tokyo  light intensity shower rain
+1     Tokyo                  shower rain
+
+[7] LOWEST TEMPERATURE RECORDED:
+   min_temp
+0      0.75
+
+[8] CRITICAL EVENT LOG:
+Empty DataFrame
+Columns: [city_name, message]
+Index: []
+
+[9] HIGH WIND ANALYSIS (>5 m/s):
+    city_name  wind_speed
+0      Mumbai        5.14
+1   Bengaluru        7.15
+2       Tokyo        7.20
+3    New York        7.20
+4      Sydney        7.20
+5       Dubai        5.79
+6   Singapore        5.14
+7     Toronto        9.39
+8      Mumbai        6.69
+9   Bengaluru        6.71
+10      Tokyo        6.17
+11   New York        7.20
+12     Sydney        7.72
+13      Dubai        5.79
+14  Singapore        5.14
+15    Toronto        9.77
+
+[10] RECENT SYSTEM HEARTBEAT (Last 5 Updates):
+   city_name            timestamp
+0    Toronto  2026-04-01 11:57:30
+1  Hong Kong  2026-04-01 11:57:29
+2  Singapore  2026-04-01 11:57:28
+3      Dubai  2026-04-01 11:57:27
+4     Moscow  2026-04-01 11:57:26
+
+------------------------------
+[11] GLOBAL AVERAGE HUMIDITY:
+ global_avg_humidity
+           60.818182
+------------------------------
+
+------------------------------
+[12] FULL RELATIONAL DATA AUDIT (JOINING 3 TABLES):
+city_name  temperature alert_type
+   Valsād        31.03       None
+    Surat        29.99   ADVISORY
+   Mumbai        29.99   ADVISORY
+    Delhi        30.05   ADVISORY
+Bengaluru        30.86       None
+  Chennai        32.11   ADVISORY
+  Kolkata        31.97   ADVISORY
+Hyderabad        31.23   ADVISORY
+     Pune        31.57       None
+Ahmedabad        29.02   ADVISORY
+------------------------------

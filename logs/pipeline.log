@@ -1,96 +1,30 @@
-2026-03-31 15:51:53,119 - INFO - Starting new ETL synchronization cycle.
-2026-03-31 15:51:53,276 - INFO - Successfully synchronized: Valsad
-2026-03-31 15:51:54,353 - INFO - Successfully synchronized: Surat
-2026-03-31 15:51:54,354 - INFO - ALERT : ADVISORY : Weather condition notice for Surat
-2026-03-31 15:51:55,471 - INFO - Successfully synchronized: Mumbai
-2026-03-31 15:51:55,471 - INFO - ALERT : ADVISORY : Weather condition notice for Mumbai
-2026-03-31 15:51:56,569 - INFO - Successfully synchronized: Delhi
-2026-03-31 15:51:56,569 - INFO - ALERT : NOTICE : Rain detected in Delhi
-2026-03-31 15:51:57,783 - INFO - Successfully synchronized: Bangalore
-2026-03-31 15:51:57,784 - INFO - ALERT : ADVISORY : Weather condition notice for Bengaluru
-2026-03-31 15:51:58,877 - INFO - Successfully synchronized: Chennai
-2026-03-31 15:52:00,147 - INFO - Successfully synchronized: Kolkata
-2026-03-31 15:52:00,147 - INFO - ALERT : ADVISORY : Weather condition notice for Kolkata
-2026-03-31 15:52:01,248 - INFO - Successfully synchronized: Hyderabad
-2026-03-31 15:52:01,249 - INFO - ALERT : ADVISORY : Weather condition notice for Hyderabad
-2026-03-31 15:52:02,480 - INFO - Successfully synchronized: Pune
-2026-03-31 15:52:02,481 - INFO - ALERT : ADVISORY : Weather condition notice for Pune
-2026-03-31 15:52:03,575 - INFO - Successfully synchronized: Ahmedabad
-2026-03-31 15:52:03,575 - INFO - ALERT : ADVISORY : Weather condition notice for Ahmedabad
-2026-03-31 15:52:04,656 - INFO - Successfully synchronized: Jaipur
-2026-03-31 15:52:04,656 - INFO - ALERT : ADVISORY : Weather condition notice for Jaipur
-2026-03-31 15:52:05,780 - INFO - Successfully synchronized: Tokyo
-2026-03-31 15:52:06,911 - INFO - Successfully synchronized: Berlin
-2026-03-31 15:52:08,046 - INFO - Successfully synchronized: New York
-2026-03-31 15:52:09,167 - INFO - Successfully synchronized: London
-2026-03-31 15:52:10,299 - INFO - Successfully synchronized: Paris
-2026-03-31 15:52:11,426 - INFO - Successfully synchronized: Sydney
-2026-03-31 15:52:12,603 - INFO - Successfully synchronized: Moscow
-2026-03-31 15:52:13,733 - INFO - Successfully synchronized: Dubai
-2026-03-31 15:52:13,733 - INFO - ALERT : NOTICE : Rain detected in Dubai
-2026-03-31 15:52:14,829 - INFO - Successfully synchronized: Singapore
-2026-03-31 15:52:15,940 - INFO - Successfully synchronized: Hong Kong
-2026-03-31 15:52:17,044 - INFO - Successfully synchronized: Toronto
-2026-03-31 15:52:17,045 - INFO - ALERT : NOTICE : Rain detected in Toronto
-2026-03-31 15:52:18,046 - INFO - Cycle finished. Successfully processed 22 cities.
-2026-03-31 16:14:17,608 - INFO - Starting new ETL synchronization cycle.
-2026-03-31 16:14:17,796 - WARNING - Validation failed for: Valsad
-2026-03-31 16:14:18,880 - WARNING - Validation failed for: Surat
-2026-03-31 16:14:19,991 - WARNING - Validation failed for: Mumbai
-2026-03-31 16:14:21,051 - WARNING - Validation failed for: Delhi
-2026-03-31 16:14:22,115 - WARNING - Validation failed for: Bangalore
-2026-03-31 16:14:23,225 - WARNING - Validation failed for: Chennai
-2026-03-31 16:14:24,331 - WARNING - Validation failed for: Kolkata
-2026-03-31 16:14:25,457 - WARNING - Validation failed for: Hyderabad
-2026-03-31 16:14:26,536 - WARNING - Validation failed for: Pune
-2026-03-31 16:14:27,630 - WARNING - Validation failed for: Ahmedabad
-2026-03-31 16:14:28,713 - WARNING - Validation failed for: Jaipur
-2026-03-31 16:14:29,821 - WARNING - Validation failed for: Tokyo
-2026-03-31 16:14:30,920 - WARNING - Validation failed for: Berlin
-2026-03-31 16:14:32,040 - WARNING - Validation failed for: New York
-2026-03-31 16:14:33,102 - WARNING - Validation failed for: London
-2026-03-31 16:14:34,214 - WARNING - Validation failed for: Paris
-2026-03-31 16:14:35,305 - WARNING - Validation failed for: Sydney
-2026-03-31 16:14:36,405 - WARNING - Validation failed for: Moscow
-2026-03-31 16:14:37,530 - WARNING - Validation failed for: Dubai
-2026-03-31 16:14:38,637 - WARNING - Validation failed for: Singapore
-2026-03-31 16:14:40,019 - WARNING - Validation failed for: Hong Kong
-2026-03-31 16:14:41,138 - WARNING - Validation failed for: Toronto
-2026-03-31 16:14:42,140 - INFO - Cycle finished. Successfully processed 0 cities.
-2026-03-31 16:19:21,065 - INFO - Starting new ETL synchronization cycle.
-2026-03-31 16:19:21,273 - ERROR - Unexpected System Crash: module 'datetime' has no attribute 'now'
-2026-03-31 16:20:09,245 - INFO - Starting new ETL synchronization cycle.
-2026-03-31 16:20:09,446 - INFO - Successfully synchronized: Valsad
-2026-03-31 16:20:11,202 - INFO - Successfully synchronized: Surat
-2026-03-31 16:20:11,203 - INFO - ALERT : ADVISORY : Weather condition notice for Surat
-2026-03-31 16:20:12,358 - INFO - Successfully synchronized: Mumbai
-2026-03-31 16:20:12,359 - INFO - ALERT : ADVISORY : Weather condition notice for Mumbai
-2026-03-31 16:20:14,193 - INFO - Successfully synchronized: Delhi
-2026-03-31 16:20:14,194 - INFO - ALERT : NOTICE : Rain detected in Delhi
-2026-03-31 16:20:17,854 - INFO - Successfully synchronized: Bangalore
-2026-03-31 16:20:17,855 - INFO - ALERT : ADVISORY : Weather condition notice for Bengaluru
-2026-03-31 16:20:19,080 - INFO - Successfully synchronized: Chennai
-2026-03-31 16:20:20,333 - INFO - Successfully synchronized: Kolkata
-2026-03-31 16:20:20,334 - INFO - ALERT : ADVISORY : Weather condition notice for Kolkata
-2026-03-31 16:20:21,423 - INFO - Successfully synchronized: Hyderabad
-2026-03-31 16:20:21,424 - INFO - ALERT : ADVISORY : Weather condition notice for Hyderabad
-2026-03-31 16:20:22,515 - INFO - Successfully synchronized: Pune
-2026-03-31 16:20:22,517 - INFO - ALERT : ADVISORY : Weather condition notice for Pune
-2026-03-31 16:20:23,625 - INFO - Successfully synchronized: Ahmedabad
-2026-03-31 16:20:23,626 - INFO - ALERT : ADVISORY : Weather condition notice for Ahmedabad
-2026-03-31 16:20:24,753 - INFO - Successfully synchronized: Jaipur
-2026-03-31 16:20:24,754 - INFO - ALERT : ADVISORY : Weather condition notice for Jaipur
-2026-03-31 16:20:25,875 - INFO - Successfully synchronized: Tokyo
-2026-03-31 16:20:26,985 - INFO - Successfully synchronized: Berlin
-2026-03-31 16:20:28,107 - INFO - Successfully synchronized: New York
-2026-03-31 16:20:29,327 - INFO - Successfully synchronized: London
-2026-03-31 16:20:30,508 - INFO - Successfully synchronized: Paris
-2026-03-31 16:20:31,627 - INFO - Successfully synchronized: Sydney
-2026-03-31 16:20:32,753 - INFO - Successfully synchronized: Moscow
-2026-03-31 16:20:33,846 - INFO - Successfully synchronized: Dubai
-2026-03-31 16:20:33,847 - INFO - ALERT : NOTICE : Rain detected in Dubai
-2026-03-31 16:20:34,971 - INFO - Successfully synchronized: Singapore
-2026-03-31 16:20:36,085 - INFO - Successfully synchronized: Hong Kong
-2026-03-31 16:20:37,231 - INFO - Successfully synchronized: Toronto
-2026-03-31 16:20:37,232 - INFO - ALERT : NOTICE : Rain detected in Toronto
-2026-03-31 16:20:38,233 - INFO - Cycle finished. Successfully processed 22 cities.
+2026-04-01 11:57:06,524 - INFO - Starting new ETL synchronization cycle.
+2026-04-01 11:57:06,709 - INFO - Successfully synchronized: Valsad
+2026-04-01 11:57:07,842 - INFO - Successfully synchronized: Surat
+2026-04-01 11:57:07,890 - INFO - ALERT : ADVISORY : Weather condition notice for Surat
+2026-04-01 11:57:09,284 - INFO - Successfully synchronized: Mumbai
+2026-04-01 11:57:09,293 - INFO - ALERT : ADVISORY : Weather condition notice for Mumbai
+2026-04-01 11:57:10,383 - INFO - Successfully synchronized: Delhi
+2026-04-01 11:57:10,410 - INFO - ALERT : ADVISORY : Weather condition notice for Delhi
+2026-04-01 11:57:11,559 - INFO - Successfully synchronized: Bangalore
+2026-04-01 11:57:12,664 - INFO - Successfully synchronized: Chennai
+2026-04-01 11:57:13,757 - INFO - Successfully synchronized: Kolkata
+2026-04-01 11:57:13,765 - INFO - ALERT : ADVISORY : Weather condition notice for Kolkata
+2026-04-01 11:57:14,851 - INFO - Successfully synchronized: Hyderabad
+2026-04-01 11:57:14,857 - INFO - ALERT : ADVISORY : Weather condition notice for Hyderabad
+2026-04-01 11:57:15,975 - INFO - Successfully synchronized: Pune
+2026-04-01 11:57:17,054 - INFO - Successfully synchronized: Ahmedabad
+2026-04-01 11:57:17,061 - INFO - ALERT : ADVISORY : Weather condition notice for Ahmedabad
+2026-04-01 11:57:18,184 - INFO - Successfully synchronized: Jaipur
+2026-04-01 11:57:19,288 - INFO - Successfully synchronized: Tokyo
+2026-04-01 11:57:19,296 - INFO - ALERT : NOTICE : Rain detected in Tokyo
+2026-04-01 11:57:20,421 - INFO - Successfully synchronized: Berlin
+2026-04-01 11:57:21,506 - INFO - Successfully synchronized: New York
+2026-04-01 11:57:22,591 - INFO - Successfully synchronized: London
+2026-04-01 11:57:23,683 - INFO - Successfully synchronized: Paris
+2026-04-01 11:57:25,254 - INFO - Successfully synchronized: Sydney
+2026-04-01 11:57:26,373 - INFO - Successfully synchronized: Moscow
+2026-04-01 11:57:27,497 - INFO - Successfully synchronized: Dubai
+2026-04-01 11:57:28,628 - INFO - Successfully synchronized: Singapore
+2026-04-01 11:57:29,738 - INFO - Successfully synchronized: Hong Kong
+2026-04-01 11:57:30,850 - INFO - Successfully synchronized: Toronto
